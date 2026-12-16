@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DBC-GKWBipartiteMatchingBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1",
+      "source": {
+        "revision": "104c08b44411162b3596bdf3863f1cc6041f44ae",
+        "path": "README.md",
+        "sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 7, Lemma 2.2",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let each side have $b$ vertices and let the maximum degree be at most a positive integer $q$. With $a=\\lceil(bq-|E|)/q\\rceil$, there are at least $(q/e)^b\\exp(-a(1+\\log q))$ matchings leaving at most $a$ uncovered vertices on each side.",
+          "title": "Matchings in bipartite graphs with a degree cap",
+          "value": "This quantifies the cost of missing edges in a matching estimate."
+        },
+        "zh": {
+          "statement": "每侧有 $b$ 个顶点，最大度至多为正整数 $q$。令 $a=\\lceil(bq-|E|)/q\\rceil$，则每侧至多留下 $a$ 个未覆盖顶点的匹配至少有 $(q/e)^b\\exp(-a(1+\\log q))$ 个。",
+          "title": "度数受限二分图的匹配计数",
+          "value": "该式量化缺边对匹配计数的影响。"
+        }
+      }
+    }
+  }
 }
