@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1",
-      "source": {
-        "revision": "104c08b44411162b3596bdf3863f1cc6041f44ae",
-        "path": "README.md",
-        "sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 7, Lemma 2.2",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Let each side have $b$ vertices and let the maximum degree be at most a positive integer $q$. With $a=\\lceil(bq-|E|)/q\\rceil$, there are at least $(q/e)^b\\exp(-a(1+\\log q))$ matchings leaving at most $a$ uncovered vertices on each side.",
@@ -37,7 +23,45 @@
           "title": "度数受限二分图的匹配计数",
           "value": "该式量化缺边对匹配计数的影响。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "An empty edge set allows all vertices to be uncovered.",
+        "correspondence": {
+          "conclusion": "Let each side have $b$ vertices and let the maximum degree be at most a positive integer $q$. With $a=\\lceil(bq-|E|)/q\\rceil$, there are at least $(q/e)^b\\exp(-a(1+\\log q))$ matchings leaving at most $a$ uncovered vertices on each side.",
+          "correspondence": "The two endpoint conditions give matchings. Natural division after adding the degree bound minus one implements the ceiling.",
+          "definitions": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+          "hypotheses": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+          "reviewer": "site-review-Dh1j15vBpKLm7iIA0ltcMX2xt5cKGyWRgkQLjw4KW2w",
+          "scope": "p. 7, Lemma 2.2",
+          "source_statement": "Lemma 2.2 . Let H be a bipartite graph with b vertices in each part and maximum degree at most q , where q\\geq 1 is an integer. Set L=bq-|E(H)| and a=\\lceil L/q\\rceil . Then H contains at least \\left(\\frac{q}{e}\\right)^{b}\\exp\\bigl(-a(1+\\log q)\\bigr) (2.1) matchings that leave at most a vertices uncovered in each part."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+        "evidence": {
+          "audit_sha256": "d9bb409063542aa1990a50d19419fc2759c9b7bc6727112f51650cd97ce8510c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cb80ca1c3bf597f0bc7ca0b45e23c7e337da15c2ad70129637415d07240bad16"
+        },
+        "nonvacuity": "The complete balanced bipartite graph realizes zero deficit at its degree.",
+        "preparer": "site-publication-104c08b44411162b3596bdf3863f1cc6041f44ae",
+        "reviewer": "site-review-Dh1j15vBpKLm7iIA0ltcMX2xt5cKGyWRgkQLjw4KW2w",
+        "source_sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
+        "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 7, Lemma 2.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "104c08b44411162b3596bdf3863f1cc6041f44ae",
+        "sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3"
+      },
+      "state": "ready",
+      "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1"
     }
   }
 }
