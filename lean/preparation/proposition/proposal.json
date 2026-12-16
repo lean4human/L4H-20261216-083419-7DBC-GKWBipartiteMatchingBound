@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 2.2 . Let H be a bipartite graph with b vertices in each part and maximum degree at most q , where q\\geq 1 is an integer. Set L=bq-|E(H)| and a=\\lceil L/q\\rceil . Then H contains at least \\left(\\frac{q}{e}\\right)^{b}\\exp\\bigl(-a(1+\\log q)\\bigr) (2.1) matchings that leave at most a vertices uncovered in each part.",
+      "id": "subcube-7",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ b q : ℕ, 1 ≤ q → ∀ E : Finset (Fin b × Fin b),\n    (∀ i, (E.filter fun e => e.1 = i).card ≤ q) →\n    (∀ j, (E.filter fun e => e.2 = j).card ≤ q) →\n    let a := (b*q - E.card + q-1) / q\n    let M := E.powerset.filter fun S : Finset (Fin b × Fin b) =>\n      (∀ e ∈ S, ∀ f ∈ S, e.1 = f.1 ∨ e.2 = f.2 → e = f) ∧ b ≤ S.card + a\n    ((q:ℝ)/Real.exp 1)^b * Real.exp (-(a:ℝ)*(1 + Real.log q)) ≤ (M.card : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-104c08b44411162b3596bdf3863f1cc6041f44ae",
+  "reading": {
+    "en": {
+      "contribution": "Matchings in bipartite graphs with a degree cap.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "This quantifies the cost of missing edges in a matching estimate.",
+      "statement": "Let each side have $b$ vertices and let the maximum degree be at most a positive integer $q$. With $a=\\lceil(bq-|E|)/q\\rceil$, there are at least $(q/e)^b\\exp(-a(1+\\log q))$ matchings leaving at most $a$ uncovered vertices on each side.",
+      "title": "Matchings in bipartite graphs with a degree cap"
+    },
+    "zh": {
+      "contribution": "度数受限二分图的匹配计数。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "该式量化缺边对匹配计数的影响。",
+      "statement": "每侧有 $b$ 个顶点，最大度至多为正整数 $q$。令 $a=\\lceil(bq-|E|)/q\\rceil$，则每侧至多留下 $a$ 个未覆盖顶点的匹配至少有 $(q/e)^b\\exp(-a(1+\\log q))$ 个。",
+      "title": "度数受限二分图的匹配计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DBC-GKWBipartiteMatchingBound",
+  "review_scope": {
+    "boundary_cases": "An empty edge set allows all vertices to be uncovered.",
+    "correspondence": {
+      "conclusion": "Let each side have $b$ vertices and let the maximum degree be at most a positive integer $q$. With $a=\\lceil(bq-|E|)/q\\rceil$, there are at least $(q/e)^b\\exp(-a(1+\\log q))$ matchings leaving at most $a$ uncovered vertices on each side.",
+      "correspondence": "The two endpoint conditions give matchings. Natural division after adding the degree bound minus one implements the ceiling.",
+      "definitions": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+      "hypotheses": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+      "reviewer": "site-review-Dh1j15vBpKLm7iIA0ltcMX2xt5cKGyWRgkQLjw4KW2w",
+      "scope": "p. 7, Lemma 2.2",
+      "source_statement": "Lemma 2.2 . Let H be a bipartite graph with b vertices in each part and maximum degree at most q , where q\\geq 1 is an integer. Set L=bq-|E(H)| and a=\\lceil L/q\\rceil . Then H contains at least \\left(\\frac{q}{e}\\right)^{b}\\exp\\bigl(-a(1+\\log q)\\bigr) (2.1) matchings that leave at most a vertices uncovered in each part."
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "Use a finite simple bipartite graph. A matching is a set of edges with no common endpoints.",
+    "nonvacuity": "The complete balanced bipartite graph realizes zero deficit at its degree.",
+    "preparer": "site-publication-104c08b44411162b3596bdf3863f1cc6041f44ae",
+    "reviewer": "site-review-Dh1j15vBpKLm7iIA0ltcMX2xt5cKGyWRgkQLjw4KW2w",
+    "source_sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
+    "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 7, Lemma 2.2",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "104c08b44411162b3596bdf3863f1cc6041f44ae",
+    "sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3"
+  },
+  "source_digest": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
+  "sources": {
+    "README.md": {
+      "sha256": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\n\ndef wishpool_target_prop : Prop :=\n  ∀ b q : ℕ, 1 ≤ q → ∀ E : Finset (Fin b × Fin b),\n    (∀ i, (E.filter fun e => e.1 = i).card ≤ q) →\n    (∀ j, (E.filter fun e => e.2 = j).card ≤ q) →\n    let a := (b*q - E.card + q-1) / q\n    let M := E.powerset.filter fun S : Finset (Fin b × Fin b) =>\n      (∀ e ∈ S, ∀ f ∈ S, e.1 = f.1 ∨ e.2 = f.2 → e = f) ∧ b ≤ S.card + a\n    ((q:ℝ)/Real.exp 1)^b * Real.exp (-(a:ℝ)*(1 + Real.log q)) ≤ (M.card : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "3861b8d3fc07d63196b0e97f5dfafab20ce56845ce66b6f4f689d540180801d1"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For sides of size zero both sides of the bound are one.",
+      "clause": "subcube-7",
+      "conclusion": "The number of such matchings is at least the printed value.",
+      "definitions": "A matching is a set of edges without common endpoints.",
+      "dependencies": "Uses finite sets of pairs and the exponential function.",
+      "hypotheses": "The degrees on both sides are at most the positive bound.",
+      "nonvacuity": "The complete bipartite graph satisfies the hypotheses.",
+      "quantifiers": "All side sizes, degree bounds and edge sets are covered.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cb80ca1c3bf597f0bc7ca0b45e23c7e337da15c2ad70129637415d07240bad16",
+  "repository": "lean4human/L4H-20261216-083419-7DBC-GKWBipartiteMatchingBound",
+  "reviewer_operation": "site-review-Dh1j15vBpKLm7iIA0ltcMX2xt5cKGyWRgkQLjw4KW2w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma gives a lower bound for the number of matchings that miss at most a given number of vertices on each side. The target has an arbitrary finite set of edges between two sides of equal size, the degree bound on both sides, the rounded deficit and the printed bound.",
+  "source_digest": "6f783863c363ab8ae30ee7741ab75180761f04c226bef014224badffcbd206c3",
+  "target_id": "proposition"
+}
